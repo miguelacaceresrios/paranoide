@@ -2,7 +2,7 @@
  
 Mod para **Slender: The Arrival** (remaster 2023, Unreal Engine 5.3) que añade un menú de trucos y una pistola para dispararle a Slender.
  
-![arma en el nivel Into the Abyss](./primeras_versiones.png)
+![arma en el nivel Into the Abyss](./primerasversiones.png)
  
 > Proyecto personal sin fines comerciales. No modifica los `.pak` del juego y se desinstala borrando dos elementos.
  
